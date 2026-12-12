@@ -11,6 +11,8 @@ const CONFIG = {
   messenger: 'x2gym.benisuef',
   mapUrl: ''                  // Google Maps link once the exact address is final
 };
+/* X2's own server (assets/config.js). When it is set, the form lands straight in the system's Leads. */
+const CLOUD = window.X2_SITE_CLOUD && window.X2_SITE_CLOUD.url && window.X2_SITE_CLOUD.key ? window.X2_SITE_CLOUD : null;
 
 const html = document.documentElement;
 const $ = (s, r = document) => r.querySelector(s);
@@ -215,6 +217,14 @@ form.addEventListener('submit', async e => {
   if (!/^01[0125]\d{8}$/.test(phone)) { phoneEl.closest('.fld').classList.add('err'); phoneEl.focus(); return tell('Use an Egyptian mobile number, 11 digits.', true); }
   const msg = `X2 GYM · Early access\nالاسم: ${name}\nالموبايل: ${phone}\nالدور: ${floor === 'Ladies' ? 'سيدات' : 'رجالة'}`;
   const btn = form.querySelector('button'); btn.disabled = true;
+  if (CLOUD) {
+    try {
+      const r = await fetch(CLOUD.url.replace(/\/$/, '') + '/rest/v1/rpc/x2_web_lead', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json', apikey: CLOUD.key }, /^eyJ/.test(CLOUD.key) ? { Authorization: 'Bearer ' + CLOUD.key } : {}), body: JSON.stringify({ p: { n: name, ph: phone, fl: floor === 'Ladies' ? 'f' : 'm' } }) });
+      if (!r.ok) throw new Error(r.status);
+      form.reset(); tell("You're on the list. We call you before opening.");
+      btn.disabled = false; return;
+    } catch (_) { /* server unreachable: fall back to chat below so the name is not lost */ }
+  }
   try {
     if (CONFIG.leadEndpoint) {
       const r = await fetch(CONFIG.leadEndpoint, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ name, phone, floor, src: 'site', at: new Date().toISOString() }) });
@@ -236,4 +246,12 @@ form.addEventListener('submit', async e => {
 /* ---------- misc ---------- */
 if (CONFIG.mapUrl) { const m = $('[data-map]'); m.href = CONFIG.mapUrl; m.hidden = false; }
 const yr = $('[data-year]'); if (yr) yr.textContent = new Date().getFullYear();
+})();
+
+/* the app buttons: on an iPhone the iPhone one comes first */
+(() => {
+  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
+  const a = document.querySelector('[data-apk]'), i = document.querySelector('[data-ios]');
+  if (!ios || !a || !i) return;
+  a.classList.remove('go'); i.classList.add('go'); i.parentNode.insertBefore(i, a);
 })();
