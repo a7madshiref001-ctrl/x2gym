@@ -19,7 +19,7 @@
 <link rel="preload" href="assets/fonts/rajdhani-600.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" as="image" href="assets/img/x2-mark.webp">
 <link rel="stylesheet" href="assets/vendor/lenis.css">
-<link rel="stylesheet" href="assets/site.css?v=4">
+<link rel="stylesheet" href="assets/site.css?v=5">
 <script>document.documentElement.classList.add('js');setTimeout(function(){var h=document.documentElement;if(!h.classList.contains('ready'))h.classList.add('static')},3500)</script>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@type":"HealthClub","name":"X2 GYM","slogan":"Stronger everyday","image":"https://a7madshiref001-ctrl.github.io/x2gym/assets/img/og.jpg","url":"https://a7madshiref001-ctrl.github.io/x2gym/","address":{"@type":"PostalAddress","streetAddress":"Nile Corniche","addressLocality":"Beni Suef","addressCountry":"EG"},"sameAs":["https://www.facebook.com/x2gym.benisuef"]}
@@ -32,15 +32,15 @@
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span></button>
     <nav class="nav" aria-label="Main">
       <a href="#floors">Floors</a>
-      <a href="#training">Training</a>
-      <a href="#membership">Membership</a>
+      <a href="#visit">Find us</a>
+      <a href="#app">App</a>
     </nav>
   </div>
   <a class="brand" href="#top" aria-label="X2 GYM, back to top"><img src="assets/img/x2-mark-160.webp" alt="X2 GYM" width="160" height="79"></a>
   <div class="hd-r">
     <nav class="nav" aria-label="More">
-      <a href="#app">App</a>
-      <a href="#visit">Visit</a>
+      <a href="#training">Training</a>
+      <a href="#membership">Membership</a>
     </nav>
     <a class="btn btn-red btn-sm" href="#join">Join early</a>
   </div>
@@ -49,10 +49,10 @@
 <div class="menu" id="menu" aria-hidden="true">
   <nav class="menu-nav" aria-label="Menu">
     <a href="#floors"><span>Floors</span></a>
+    <a href="#visit"><span>Find us</span></a>
+    <a href="#app"><span>App</span></a>
     <a href="#training"><span>Training</span></a>
     <a href="#membership"><span>Membership</span></a>
-    <a href="#app"><span>App</span></a>
-    <a href="#visit"><span>Visit</span></a>
   </nav>
   <i class="rline" aria-hidden="true"></i>
   <p class="ar" lang="ar" dir="rtl">كورنيش النيل · بني سويف</p>
@@ -72,59 +72,119 @@
     </div>
   </section>
 
-  <!-- 2 · the doors open -->
-  <section class="doors" aria-label="More than a gym">
-    <div class="doors-pin">
-      <figure class="doors-img">
-        <picture>
-          <source media="(max-width: 700px)" srcset="assets/img/hero-tall-480.webp 480w, assets/img/hero-tall.webp 756w" sizes="100vw">
-          <img src="assets/img/hero.webp" srcset="assets/img/hero-720.webp 720w, assets/img/hero.webp 1344w" sizes="100vw" alt="A lifter chalking his hands in front of the lit X2 GYM sign" width="1344" height="756">
-        </picture>
-        <i class="doors-shade" aria-hidden="true"></i>
-      </figure>
-      <div class="doors-txt">
-        <p class="eyebrow">Opening soon · Beni Suef</p>
-        <h2 class="h-xl">More than<br>a gym.</h2>
-        <p class="ar" lang="ar" dir="rtl">أكبر صرح رياضي في بني سويف · على كورنيش النيل</p>
+  <!-- 2 · two floors: come together, each to your own floor -->
+  <section class="duo" id="floors" aria-label="Two floors">
+    <div class="duo-pin">
+      <header class="duo-hd">
+        <p class="eyebrow">Two floors</p>
+        <h2 class="h-lg">Come together.<br>Train apart.</h2>
+        <p class="ar" lang="ar" dir="rtl">تعالى إنت ومراتك أو خطيبتك، وكل واحد يطلع على دوره.</p>
+      </header>
+      <div class="bld" role="img" aria-label="The X2 building on the Corniche: the bank at street level, the ladies floor above it, the men's floor on top">
+        <div class="lvl lvl-m">
+          <img src="assets/img/men-720.webp?v=2" alt="" width="720" height="579" loading="lazy">
+          <div class="lvl-cap"><b>Men</b><span>Upper floor</span><span class="ar" lang="ar" dir="rtl">دور الرجالة</span></div>
+          <i class="lvl-line" aria-hidden="true"></i>
+        </div>
+        <div class="lvl lvl-f">
+          <img src="assets/img/ladies-720.webp?v=2" alt="" width="720" height="305" loading="lazy">
+          <div class="lvl-cap"><b>Ladies</b><span>Private floor</span><span class="ar" lang="ar" dir="rtl">دور السيدات</span></div>
+          <i class="lvl-line" aria-hidden="true"></i>
+        </div>
+        <div class="lvl lvl-b">
+          <div class="lvl-cap"><span>Abu Dhabi Islamic Bank</span><span class="ar" lang="ar" dir="rtl">بنك أبوظبي الإسلامي</span></div>
+        </div>
+        <i class="bld-core" aria-hidden="true"></i>
+        <i class="bld-street" aria-hidden="true"></i>
+        <span class="bld-road" aria-hidden="true">Nile Corniche</span>
+        <span class="dot dot-him" aria-hidden="true"><i></i><em>Him</em></span>
+        <span class="dot dot-her" aria-hidden="true"><i></i><em>Her</em></span>
       </div>
     </div>
   </section>
 
-  <!-- 3 · floors -->
-  <section class="sec floors" id="floors">
+  <!-- 3 · where: on the Corniche, right above the bank -->
+  <section class="sec where" id="visit">
     <header class="sec-hd">
-      <p class="eyebrow" data-rv>Two floors</p>
-      <h2 class="h-lg" data-split>One standard.</h2>
+      <p class="eyebrow" data-rv>Find us</p>
+      <h2 class="h-lg" data-split>Right above ADIB.</h2>
       <i class="rline" data-line aria-hidden="true"></i>
-      <p class="ar" lang="ar" dir="rtl" data-rv>دور كامل للرجالة، ودور كامل للسيدات</p>
+      <p class="ar" lang="ar" dir="rtl" data-rv>كورنيش النيل، فوق بنك أبوظبي الإسلامي،<br>على نفس صف بلبن.</p>
     </header>
-    <div class="floor-grid">
-      <a class="floor" href="#join" data-pick="Men">
-        <figure class="ph" data-img><img src="assets/img/men.webp?v=2" srcset="assets/img/men-720.webp?v=2 720w, assets/img/men.webp?v=2 940w" sizes="(max-width: 860px) 92vw, 46vw" alt="The men's floor: racks under red light lines, the Nile behind the glass" width="940" height="756" loading="lazy"></figure>
-        <div class="floor-cap">
-          <div>
-            <p class="eyebrow">First floor</p>
-            <h3>Men</h3>
-            <p class="small">Racks, platforms, free weights, cardio.</p>
-            <p class="ar" lang="ar" dir="rtl">الدور الأول للرجالة</p>
-          </div>
-        </div>
-      </a>
-      <a class="floor" href="#join" data-pick="Ladies">
-        <figure class="ph" data-img><img src="assets/img/ladies.webp?v=2" srcset="assets/img/ladies-720.webp?v=2 720w, assets/img/ladies.webp?v=2 1584w" sizes="(max-width: 860px) 92vw, 46vw" alt="The ladies' floor at dusk: charcoal walls, red light lines, the Nile behind the glass" width="1584" height="672" loading="lazy" style="object-position:36% 50%"></figure>
-        <div class="floor-cap">
-          <div>
-            <p class="eyebrow">Ground floor</p>
-            <h3>Ladies</h3>
-            <p class="small">A private floor, just for ladies.</p>
-            <p class="ar" lang="ar" dir="rtl">الدور الأرضي للسيدات · خصوصية كاملة</p>
-          </div>
-        </div>
-      </a>
+    <figure class="map" role="img" aria-label="Map: X2 GYM on the Nile Corniche in Beni Suef, above Abu Dhabi Islamic Bank, a few steps from B.Laban">
+      <svg viewBox="0 0 600 600" aria-hidden="true">
+        <defs>
+          <linearGradient id="nileG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d141b"/><stop offset="1" stop-color="#070a0d"/></linearGradient>
+        </defs>
+        <g class="m-nile">
+          <path d="M-21 604 L667 122 L760 760 L-120 760 Z" fill="url(#nileG)"/>
+          <path class="m-wave" d="M60 640 L700 192 M120 690 L720 270 M200 720 L740 356 M300 740 L760 450" />
+          <path class="m-bank" d="M-21 604 L667 122"/>
+        </g>
+        <g class="m-streets">
+          <path d="M53 503 L-96 290 M159 429 L10 216 M266 354 L117 141 M372 280 L223 67 M479 205 L330 -8 M585 131 L436 -82"/>
+        </g>
+        <g class="m-road">
+          <path class="m-road-fill" d="M-44 571 L644 89"/>
+          <path class="m-edge" d="M-49 564 L639 82"/>
+          <path class="m-edge" d="M-39 578 L649 96"/>
+        </g>
+        <g class="m-walk">
+          <circle cx="296" cy="302" r="3"/><circle cx="310" cy="292" r="3"/><circle cx="324" cy="282" r="3"/><circle cx="338" cy="272" r="3"/>
+        </g>
+      </svg>
+      <span class="m-lbl m-nile-t" aria-hidden="true">Nile<span class="ar" lang="ar">النيل</span></span>
+      <span class="m-lbl m-road-t" aria-hidden="true"><span class="ar" lang="ar">كورنيش النيل</span>Nile Corniche</span>
+      <span class="m-pt m-bl" aria-hidden="true"><i></i><span><b>B.Laban</b><span class="ar" lang="ar">بلبن</span></span></span>
+      <span class="m-pin" aria-hidden="true"><i class="m-ring"></i><i class="m-head"></i></span>
+      <span class="m-card" aria-hidden="true"><img src="assets/img/x2-mark-160.webp" alt="" width="160" height="79"><span>Above ADIB</span><span class="ar" lang="ar">فوق بنك أبوظبي الإسلامي</span></span>
+    </figure>
+    <dl class="facts">
+      <div data-rv><dt>Where</dt><dd>Nile Corniche, Beni Suef<span class="ar" lang="ar" dir="rtl">كورنيش النيل، فوق بنك أبوظبي الإسلامي</span></dd></div>
+      <div data-rv><dt>When</dt><dd>Opening soon<span class="sub">Hours announced at opening</span></dd></div>
+      <div data-rv><dt>Talk</dt><dd><a class="ul" href="https://www.facebook.com/x2gym.benisuef" target="_blank" rel="noopener">Facebook</a><span class="sub">x2gym.benisuef</span></dd></div>
+    </dl>
+    <div class="center btns" data-rv>
+      <a class="btn btn-red" href="#" target="_blank" rel="noopener" data-map hidden>Directions<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-line" href="https://m.me/x2gym.benisuef" target="_blank" rel="noopener">Message us<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
     </div>
   </section>
 
-  <!-- 4 · training -->
+  <!-- 4 · the app in four steps -->
+  <section class="sec app" id="app">
+    <header class="sec-hd">
+      <p class="eyebrow" data-rv>The X2 app</p>
+      <h2 class="h-lg" data-split>Your gym.<br>In your pocket.</h2>
+      <i class="rline" data-line aria-hidden="true"></i>
+      <p class="ar" lang="ar" dir="rtl" data-rv>كل حاجة في الجيم من موبايلك، في 4 خطوات.</p>
+    </header>
+    <div class="steps">
+      <div class="steps-in">
+        <figure class="phone" aria-label="Screens from the X2 member app">
+          <div class="screen">
+            <div class="scr on"><img src="assets/img/app2-home.webp" alt="Member card with the QR code" width="600" height="1298"><i class="scan" aria-hidden="true"></i></div>
+            <div class="scr"><img src="assets/img/app2-classes.webp" alt="Today's classes with Book buttons" width="600" height="1298" loading="lazy"><i class="hl" style="--x:75.6%;--y:19.7%;--w:15.3%;--h:4.1%" aria-hidden="true"></i></div>
+            <div class="scr"><img src="assets/img/app2-me.webp" alt="Account with the plan and Renew" width="600" height="1298" loading="lazy"><i class="hl" style="--x:4.6%;--y:48%;--w:90.8%;--h:7.2%" aria-hidden="true"></i></div>
+            <div class="scr"><img src="assets/img/app2-progress.webp" alt="Progress: visits, weight and body check" width="600" height="1298" loading="lazy"><i class="hl" style="--x:4.6%;--y:52%;--w:90.8%;--h:24%" aria-hidden="true"></i></div>
+          </div>
+        </figure>
+        <div class="step-bar" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+        <ol class="step-list">
+          <li class="step on"><button type="button"><span class="step-n">01</span><b>Your QR is your key.</b><span class="ar" lang="ar" dir="rtl">افتح التطبيق، ورّي الكود للبوابة، وادخل.</span></button></li>
+          <li class="step"><button type="button"><span class="step-n">02</span><b>Book your class.</b><span class="ar" lang="ar" dir="rtl">اختار الكلاس واحجز مكانك من موبايلك.</span></button></li>
+          <li class="step"><button type="button"><span class="step-n">03</span><b>Renew or freeze.</b><span class="ar" lang="ar" dir="rtl">جدّد أو جمّد اشتراكك من غير طابور.</span></button></li>
+          <li class="step"><button type="button"><span class="step-n">04</span><b>See your progress.</b><span class="ar" lang="ar" dir="rtl">تمرينك ووزنك قدامك أول بأول.</span></button></li>
+        </ol>
+      </div>
+    </div>
+    <div class="stores" data-rv>
+      <a class="store go" href="https://github.com/a7madshiref001-ctrl/x2-app/releases/latest/download/X2-GYM.apk" data-apk><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 17v3h16v-3"/></svg><span><small>Android</small>Download the app</span></a>
+      <a class="store" href="https://a7madshiref001-ctrl.github.io/x2-app/member.html" target="_blank" rel="noopener" data-ios><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3c.2 1.3-.4 2.6-1.2 3.4-.8.9-2 1.4-3.1 1.3-.2-1.2.4-2.5 1.2-3.3.8-.8 2.1-1.4 3.1-1.4zM19.3 16.6c-.5 1.2-.8 1.7-1.5 2.8-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-3.9 1c-1.7 0-2.9-1.6-3.9-3C-.6 15.6.2 9.9 3.6 8.4c1.2-.6 2.6-.6 3.5-.1.9.4 1.8.9 2.9.9 1 0 1.7-.6 3.2-1 1.8-.4 3.6.3 4.7 1.6-4.1 2.3-3.4 8.1 1.4 6.8z"/></svg><span><small>iPhone</small>Open the app</span></a>
+      <p class="ar store-note" lang="ar" dir="rtl">أندرويد: نزّل التطبيق وافتح الملف عشان يتثبّت.<br>آيفون: افتحه من <bdi>Safari</bdi> واضغط زرار المشاركة، وبعدين <bdi dir="ltr">Add to Home Screen</bdi>.</p>
+    </div>
+  </section>
+
+  <!-- 5 · training -->
   <section class="sec training" id="training">
     <header class="sec-hd">
       <p class="eyebrow" data-rv>Training</p>
@@ -156,7 +216,7 @@
     </div>
   </section>
 
-  <!-- 5 · membership -->
+  <!-- 6 · membership -->
   <section class="sec plans" id="membership">
     <header class="sec-hd">
       <p class="eyebrow" data-rv>Membership</p>
@@ -172,32 +232,6 @@
       <li class="plan" data-rv><span class="plan-i">04</span><span class="plan-n">Personal Training</span><span class="plan-p">At opening</span></li>
     </ol>
     <div class="center" data-rv><a class="btn btn-red" href="#join">Get early access<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
-  </section>
-
-  <!-- 6 · app -->
-  <section class="sec app" id="app">
-    <header class="sec-hd">
-      <p class="eyebrow" data-rv>The X2 app</p>
-      <h2 class="h-lg" data-split>A stronger you. In your pocket.</h2>
-      <i class="rline" data-line aria-hidden="true"></i>
-      <p class="ar" lang="ar" dir="rtl" data-rv>جدّد وجمّد واحجز وادخل الجيم من موبايلك</p>
-    </header>
-    <div class="phones" aria-label="Screens from the X2 member app">
-      <figure class="phone p1" data-phone><div class="screen"><img src="assets/img/app-workout.webp" alt="Workout log in the X2 app" width="780" height="1688" loading="lazy"></div></figure>
-      <figure class="phone p2" data-phone><div class="screen"><div class="shot"><img src="assets/img/app-home.webp" alt="Member card with the rotating QR code" width="780" height="1688" loading="lazy"><i class="scan" aria-hidden="true"></i></div></div></figure>
-      <figure class="phone p3" data-phone><div class="screen"><img src="assets/img/app-progress.webp" alt="Progress and weight tracking" width="780" height="1688" loading="lazy"></div></figure>
-    </div>
-    <ul class="feat">
-      <li data-rv><b>Check in</b><span>Your QR is your key.</span></li>
-      <li data-rv><b>Renew</b><span>One tap. No queue.</span></li>
-      <li data-rv><b>Freeze</b><span>Travelling? Pause it.</span></li>
-      <li data-rv><b>Track</b><span>Every set, every week.</span></li>
-    </ul>
-    <div class="stores" data-rv>
-      <a class="store go" href="https://github.com/a7madshiref001-ctrl/x2-app/releases/latest/download/X2-GYM.apk" data-apk><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M4 17v3h16v-3"/></svg><span><small>Android</small>Download the app</span></a>
-      <a class="store" href="https://a7madshiref001-ctrl.github.io/x2-app/member.html" target="_blank" rel="noopener" data-ios><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15.5 3c.2 1.3-.4 2.6-1.2 3.4-.8.9-2 1.4-3.1 1.3-.2-1.2.4-2.5 1.2-3.3.8-.8 2.1-1.4 3.1-1.4zM19.3 16.6c-.5 1.2-.8 1.7-1.5 2.8-1 1.4-2.3 3.1-4 3.1-1.5 0-1.9-1-3.9-1s-2.5 1-3.9 1c-1.7 0-2.9-1.6-3.9-3C-.6 15.6.2 9.9 3.6 8.4c1.2-.6 2.6-.6 3.5-.1.9.4 1.8.9 2.9.9 1 0 1.7-.6 3.2-1 1.8-.4 3.6.3 4.7 1.6-4.1 2.3-3.4 8.1 1.4 6.8z"/></svg><span><small>iPhone</small>Open the app</span></a>
-      <p class="ar store-note" lang="ar" dir="rtl">أندرويد: نزّل التطبيق وافتح الملف عشان يتثبّت.<br>آيفون: افتحه من <bdi>Safari</bdi> واضغط زرار المشاركة، وبعدين <bdi dir="ltr">Add to Home Screen</bdi>.</p>
-    </div>
   </section>
 
   <!-- 7 · early access -->
@@ -225,24 +259,6 @@
     </div>
   </section>
 
-  <!-- 8 · visit -->
-  <section class="sec visit" id="visit">
-    <figure class="ph visit-img" data-img><img src="assets/img/exterior.webp" srcset="assets/img/exterior-720.webp 720w, assets/img/exterior.webp 1344w" sizes="100vw" alt="The X2 GYM building on the Nile Corniche at dusk" width="1344" height="756" loading="lazy" data-par></figure>
-    <header class="sec-hd">
-      <p class="eyebrow" data-rv>Visit</p>
-      <h2 class="h-lg" data-split>Find us.</h2>
-      <i class="rline" data-line aria-hidden="true"></i>
-    </header>
-    <dl class="facts">
-      <div data-rv><dt>Where</dt><dd>Nile Corniche, Beni Suef<span class="ar" lang="ar" dir="rtl">كورنيش النيل · بني سويف</span></dd></div>
-      <div data-rv><dt>When</dt><dd>Opening soon<span class="sub">Hours announced at opening</span></dd></div>
-      <div data-rv><dt>Talk</dt><dd><a class="ul" href="https://www.facebook.com/x2gym.benisuef" target="_blank" rel="noopener">Facebook</a><span class="sub">x2gym.benisuef</span></dd></div>
-    </dl>
-    <div class="center btns" data-rv>
-      <a class="btn btn-line" href="https://m.me/x2gym.benisuef" target="_blank" rel="noopener">Message us<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-      <a class="btn btn-line" href="#" target="_blank" rel="noopener" data-map hidden>Directions</a>
-    </div>
-  </section>
 </main>
 
 <footer class="ft">
@@ -253,7 +269,7 @@
     <span class="lk-tag"><i aria-hidden="true"></i><b>Stronger everyday</b><i aria-hidden="true"></i></span>
   </div>
   <nav class="ft-nav" aria-label="Footer">
-    <a href="#floors">Floors</a><a href="#training">Training</a><a href="#membership">Membership</a><a href="#app">App</a><a href="#visit">Visit</a>
+    <a href="#floors">Floors</a><a href="#visit">Find us</a><a href="#app">App</a><a href="#training">Training</a><a href="#membership">Membership</a>
     <a href="https://www.facebook.com/x2gym.benisuef" target="_blank" rel="noopener">Facebook</a>
   </nav>
   <div class="ft-bot">
@@ -268,6 +284,6 @@
 <script src="assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="assets/vendor/SplitText.min.js" defer></script>
 <script src="assets/vendor/lenis.min.js" defer></script>
-<script src="assets/site.js?v=5" defer></script>
+<script src="assets/site.js?v=6" defer></script>
 </body>
 </html>

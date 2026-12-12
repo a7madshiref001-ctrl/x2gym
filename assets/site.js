@@ -9,7 +9,7 @@ const CONFIG = {
   whatsapp: '',               // owner's WhatsApp in international form without +, e.g. '2010XXXXXXXX'
   leadEndpoint: '',           // later: the system's lead API (POST JSON)
   messenger: 'x2gym.benisuef',
-  mapUrl: ''                  // Google Maps link once the exact address is final
+  mapUrl: 'https://www.google.com/maps/search/?api=1&query=29.0656507%2C31.106672'   // Nile Corniche, above Abu Dhabi Islamic Bank
 };
 /* X2's own server (assets/config.js). When it is set, the form lands straight in the system's Leads. */
 const CLOUD = window.X2_SITE_CLOUD && window.X2_SITE_CLOUD.url && window.X2_SITE_CLOUD.key ? window.X2_SITE_CLOUD : null;
@@ -22,6 +22,22 @@ const G = window.gsap, ST = window.ScrollTrigger, Split = window.SplitText;
 const motionOK = !!(G && ST && Split) && !reduce;
 const hd = $('#hd'), form = $('#joinForm');
 let lenis = null;
+
+/* ---------- the app in four steps: the screen follows the step ---------- */
+const steps = $('.steps');
+let stepsST = null, stepNow = 0;
+const showStep = i => {
+  if (!steps) return;
+  stepNow = i;
+  $$('.scr', steps).forEach((x, k) => x.classList.toggle('on', k === i));
+  $$('.step', steps).forEach((x, k) => x.classList.toggle('on', k === i));
+  $$('.step-bar i', steps).forEach((x, k) => x.classList.toggle('on', k === i));
+};
+if (steps) $$('.step button', steps).forEach((b, k) => b.addEventListener('click', () => {
+  if (!stepsST) return showStep(k);
+  const n = $$('.step', steps).length, y = stepsST.start + (stepsST.end - stepsST.start) * (k + .5) / n;
+  if (lenis) lenis.scrollTo(y, { duration: 1.2 }); else scrollTo({ top: y, behavior: 'smooth' });
+}));
 
 /* ---------- menu ---------- */
 const menuBtn = $('.menu-btn'), menu = $('#menu');
@@ -81,7 +97,7 @@ const navIO = new IntersectionObserver(es => es.forEach(e => {
   const id = '#' + (e.target.id === 'join' ? 'membership' : e.target.id);
   navLinks.forEach(a => a.toggleAttribute('aria-current', a.getAttribute('href') === id));
 }), { rootMargin: '-48% 0px -48% 0px' });
-['top', 'floors', 'training', 'membership', 'app', 'join', 'visit'].forEach(id => {
+['top', 'floors', 'visit', 'app', 'training', 'membership', 'join'].forEach(id => {
   const s = document.getElementById(id);
   if (s) navIO.observe(s);
 });
@@ -128,16 +144,59 @@ function motion() {
 
   const mm = G.matchMedia();
 
-  /* the doors open: a narrow frame widens to the whole floor */
-  mm.add({ small: '(max-width: 700px)', big: '(min-width: 701px)' }, ctx => {
-    const side = ctx.conditions.small ? 30 : 41;
-    G.timeline({ scrollTrigger: { trigger: '.doors', start: 'top top', end: ctx.conditions.small ? '+=110%' : '+=150%', pin: '.doors-pin', scrub: 1, anticipatePin: 1 } })
-      .fromTo('.doors-img', { clipPath: `inset(14% ${side}% 14% ${side}%)` }, { clipPath: 'inset(0% 0% 0% 0%)', ease: 'none', duration: 1 })
-      .fromTo('.doors-img img', { scale: 1.35 }, { scale: 1, ease: 'none', duration: 1 }, 0)
-      .fromTo('.doors-shade', { autoAlpha: 0 }, { autoAlpha: 1, ease: 'none', duration: .35 }, .55)
-      .fromTo('.doors-txt > *', { autoAlpha: 0, y: 40 }, { autoAlpha: 1, y: 0, stagger: .07, ease: 'power2.out', duration: .3 }, .68)
-      .to({}, { duration: .25 });
+  /* two floors: two lights come in from the Corniche together, one stops at the ladies floor, one goes on up */
+  mm.add({ small: '(max-width: 760px)', big: '(min-width: 761px)' }, ctx => {
+    const him = '.dot-him', her = '.dot-her';
+    G.set(['.lvl-m img', '.lvl-f img'], { opacity: .1 });
+    G.set(['.lvl-m .lvl-cap', '.lvl-f .lvl-cap'], { autoAlpha: .2 });
+    G.set('.duo .lvl-line', { scaleX: 0 });
+    G.set([him, her], { autoAlpha: 0, top: '88%' });
+    G.set(her, { left: '-3%' }); G.set(him, { left: '-11%' });
+    G.from('.duo-hd > *', { autoAlpha: 0, y: 30, duration: 1.2, ease: 'expo.out', stagger: .08, scrollTrigger: { trigger: '.duo', start: 'top 75%', once: true } });
+    G.timeline({ defaults: { ease: 'none' }, scrollTrigger: { trigger: '.duo', start: 'top top', end: ctx.conditions.small ? '+=170%' : '+=190%', pin: '.duo-pin', scrub: .8, anticipatePin: 1, onToggle: self => html.classList.toggle('pinning', self.isActive) } })
+      .to([him, her], { autoAlpha: 1, duration: .04 }, .06)
+      .to(her, { left: '96%', duration: .24 }, .06)
+      .to(him, { left: '92%', duration: .24 }, .06)
+      .to([him, her], { top: '50%', duration: .2, ease: 'power1.inOut' }, .32)
+      .to(her, { left: '70%', duration: .12, ease: 'power1.out' }, .54)
+      .to('.lvl-f img', { opacity: .8, duration: .12 }, .56)
+      .to('.lvl-f .lvl-cap', { autoAlpha: 1, duration: .08 }, .58)
+      .to('.lvl-f .lvl-line', { scaleX: 1, duration: .12, ease: 'expo.out' }, .56)
+      .to(him, { top: '17%', duration: .14, ease: 'power1.inOut' }, .56)
+      .to(him, { left: '70%', duration: .12, ease: 'power1.out' }, .72)
+      .to('.lvl-m img', { opacity: .8, duration: .12 }, .74)
+      .to('.lvl-m .lvl-cap', { autoAlpha: 1, duration: .08 }, .76)
+      .to('.lvl-m .lvl-line', { scaleX: 1, duration: .12, ease: 'expo.out' }, .74)
+      .to({}, { duration: .14 });
   });
+
+  /* the map: the Nile, the Corniche, B.Laban, then the pin drops right above the bank */
+  if ($('.map')) {
+    const edges = $$('.m-edge, .m-road-fill');
+    edges.forEach(pth => { const L = pth.getTotalLength(); G.set(pth, { strokeDasharray: L, strokeDashoffset: L }); });
+    G.set('.m-nile', { autoAlpha: 0 });
+    G.set('.m-streets path', { autoAlpha: 0 });
+    G.set('.m-walk circle', { autoAlpha: 0, scale: 0, transformOrigin: '50% 50%' });
+    G.set(['.m-bl', '.m-card', '.m-road-t', '.m-nile-t'], { autoAlpha: 0 });
+    G.set('.m-pin', { autoAlpha: 0, y: -60 });
+    G.timeline({ defaults: { ease: 'expo.out' }, scrollTrigger: { trigger: '.map', start: 'top 70%', once: true } })
+      .to('.m-nile', { autoAlpha: 1, duration: 1.4 }, 0)
+      .to(edges, { strokeDashoffset: 0, duration: 1.6, ease: 'expo.inOut' }, .1)
+      .to('.m-streets path', { autoAlpha: 1, duration: .8, stagger: .06 }, .6)
+      .to(['.m-road-t', '.m-nile-t'], { autoAlpha: 1, duration: 1 }, 1)
+      .to('.m-bl', { autoAlpha: 1, duration: .8 }, 1.3)
+      .to('.m-walk circle', { autoAlpha: 1, scale: 1, duration: .3, stagger: { each: .14, from: 'end' } }, 1.7)
+      .to('.m-pin', { autoAlpha: 1, y: 0, duration: 1, ease: 'bounce.out' }, 2.25)
+      .fromTo('.m-card', { autoAlpha: 0, x: -10 }, { autoAlpha: 1, x: 0, duration: 1 }, 2.75);
+  }
+
+  /* the app: the section holds while the four steps go by */
+  if (steps) {
+    steps.classList.add('pinned');
+    stepsST = ST.create({ trigger: steps, start: 'top top', end: () => '+=' + Math.round(innerHeight * 2.6), pin: true, anticipatePin: 1, onToggle: self => html.classList.toggle('pinning', self.isActive),
+      onUpdate: self => { const n = $$('.scr', steps).length, i = Math.min(n - 1, Math.floor(self.progress * n)); if (i !== stepNow) showStep(i); } });
+    G.from('.phone', { y: 120, autoAlpha: 0, duration: 1.6, ease: 'expo.out', scrollTrigger: { trigger: steps, start: 'top 85%', once: true } });
+  }
 
   /* headings: lines rise out of a mask */
   $$('[data-split]').forEach(el => {
@@ -169,18 +228,6 @@ function motion() {
       .fromTo(img, { scale: par ? 1.45 : 1.25 }, { scale: par ? 1.2 : 1, duration: 2, ease: 'expo.out', clearProps: par ? '' : 'transform' }, .1);
   });
 
-  /* floor captions follow their photo */
-  $$('.floor').forEach(f => {
-    const kids = $$('.floor-cap > *, .floor-cap > div > *', f).filter(k => k.tagName !== 'DIV');
-    G.set(kids, { autoAlpha: 0, y: 24 });
-    ST.create({ trigger: f, start: 'top 70%', once: true,
-      onEnter: () => G.to(kids, { autoAlpha: 1, y: 0, duration: 1.2, ease: 'expo.out', stagger: .07, delay: .5 }) });
-  });
-
-  /* phones rise */
-  G.from('[data-phone]', { y: 140, autoAlpha: 0, duration: 1.8, ease: 'expo.out', stagger: .12,
-    scrollTrigger: { trigger: '.phones', start: 'top 85%', once: true } });
-
   /* depth on desktop only */
   mm.add('(min-width: 961px) and (pointer: fine)', () => {
     $$('[data-par]').forEach(img => {
@@ -188,8 +235,6 @@ function motion() {
       G.fromTo(img, { yPercent: -7 }, { yPercent: 7, ease: 'none',
         scrollTrigger: { trigger: img.closest('section'), start: 'top bottom', end: 'bottom top', scrub: true } });
     });
-    G.to('.phone.p1', { yPercent: -9, ease: 'none', scrollTrigger: { trigger: '.phones', start: 'top bottom', end: 'bottom top', scrub: true } });
-    G.to('.phone.p3', { yPercent: -16, ease: 'none', scrollTrigger: { trigger: '.phones', start: 'top bottom', end: 'bottom top', scrub: true } });
   });
 
   addEventListener('load', () => ST.refresh());
