@@ -292,11 +292,3 @@ form.addEventListener('submit', async e => {
 if (CONFIG.mapUrl) { const m = $('[data-map]'); m.href = CONFIG.mapUrl; m.hidden = false; }
 const yr = $('[data-year]'); if (yr) yr.textContent = new Date().getFullYear();
 })();
-
-/* the app buttons: on an iPhone the iPhone one comes first */
-(() => {
-  const ios = /iPhone|iPad|iPod/.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-  const a = document.querySelector('[data-apk]'), i = document.querySelector('[data-ios]');
-  if (!ios || !a || !i) return;
-  a.classList.remove('go'); i.classList.add('go'); i.parentNode.insertBefore(i, a);
-})();
