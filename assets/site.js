@@ -266,6 +266,8 @@ form.addEventListener('submit', async e => {
     try {
       const r = await fetch(CLOUD.url.replace(/\/$/, '') + '/rest/v1/rpc/x2_web_lead', { method: 'POST', headers: Object.assign({ 'Content-Type': 'application/json', apikey: CLOUD.key }, /^eyJ/.test(CLOUD.key) ? { Authorization: 'Bearer ' + CLOUD.key } : {}), body: JSON.stringify({ p: { n: name, ph: phone, fl: floor === 'Ladies' ? 'f' : 'm' } }) });
       if (!r.ok) throw new Error(r.status);
+      const res = await r.json().catch(() => null);
+      if (res && res.ok === false) throw new Error('busy');   // the server is taking too many forms right now: use chat instead
       form.reset(); tell("You're on the list. We call you before opening.");
       btn.disabled = false; return;
     } catch (_) { /* server unreachable: fall back to chat below so the name is not lost */ }
