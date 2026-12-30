@@ -1,298 +1,131 @@
 <!doctype html>
-<html lang="en" dir="ltr">
+<html lang="ar" dir="rtl">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-2fKFu+Tf9qYZaxaowS9AsFDJ031sXUYq4BdIwrfyNEg='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://njeqatrqyaqtlsyjmwml.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://njeqatrqyaqtlsyjmwml.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>X2 GYM · Beni Suef</title>
-<meta name="description" content="X2 GYM. Two full floors on the Nile Corniche in Beni Suef. Men on the first floor, ladies on a private ground floor. Opening soon.">
-<meta name="theme-color" content="#050505">
+<title>X2 GYM · تمرينك على النيل · بني سويف</title>
+<meta name="description" content="X2 GYM على كورنيش النيل في بني سويف: ساونا وجاكوزي وسبا وحمام تلج ولوكر ذكي وأحدث الأجهزة. الافتتاح قريباً.">
+<meta name="theme-color" content="#F8F5EF">
 <link rel="icon" type="image/png" href="assets/img/x2-favicon.png">
 <link rel="apple-touch-icon" href="assets/img/x2-icon-180.png">
 <meta property="og:type" content="website">
-<meta property="og:title" content="X2 GYM · Stronger everyday">
-<meta property="og:description" content="Two full floors on the Nile Corniche, Beni Suef. Opening soon.">
-<meta property="og:image" content="https://a7madshiref001-ctrl.github.io/x2gym/assets/img/og.jpg">
+<meta property="og:title" content="X2 GYM · تمرينك على النيل">
+<meta property="og:description" content="كورنيش النيل، بني سويف. الافتتاح قريباً.">
+<meta property="og:image" content="https://a7madshiref001-ctrl.github.io/x2gym/assets/img/l-nile.webp">
 <meta property="og:url" content="https://a7madshiref001-ctrl.github.io/x2gym/">
 <link rel="canonical" href="https://a7madshiref001-ctrl.github.io/x2gym/">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="preload" href="assets/fonts/montserrat-900.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/rajdhani-600.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" as="image" href="assets/img/x2-mark.webp">
-<link rel="stylesheet" href="assets/vendor/lenis.css">
-<link rel="stylesheet" href="assets/site.css?v=6">
-<script>document.documentElement.classList.add('js');setTimeout(function(){var h=document.documentElement;if(!h.classList.contains('ready'))h.classList.add('static')},3500)</script>
+<link rel="preload" href="assets/fonts/alexandria-arabic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/img/l-reception.webp" as="image">
+<link rel="stylesheet" href="assets/site.css?v=11">
 <script type="application/ld+json">
-{"@context":"https://schema.org","@type":"HealthClub","name":"X2 GYM","slogan":"Stronger everyday","image":"https://a7madshiref001-ctrl.github.io/x2gym/assets/img/og.jpg","url":"https://a7madshiref001-ctrl.github.io/x2gym/","address":{"@type":"PostalAddress","streetAddress":"Nile Corniche","addressLocality":"Beni Suef","addressCountry":"EG"},"sameAs":["https://www.facebook.com/x2gym.benisuef"]}
+{"@context":"https://schema.org","@type":"HealthClub","name":"X2 GYM","telephone":"+201558340004","url":"https://a7madshiref001-ctrl.github.io/x2gym/","address":{"@type":"PostalAddress","streetAddress":"كورنيش النيل","addressLocality":"Beni Suef","addressCountry":"EG"},"sameAs":["https://www.facebook.com/x2gym.benisuef"]}
 </script>
 </head>
 <body>
-
-<header class="hd" id="hd">
-  <div class="hd-l">
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><i aria-hidden="true"></i><span>Menu</span></button>
-    <nav class="nav" aria-label="Main">
-      <a href="#floors">Floors</a>
-      <a href="#visit">Find us</a>
-      <a href="#app">App</a>
-    </nav>
-  </div>
-  <a class="brand" href="#top" aria-label="X2 GYM, back to top"><img src="assets/img/x2-mark-160.webp" alt="X2 GYM" width="160" height="79"></a>
-  <div class="hd-r">
-    <nav class="nav" aria-label="More">
-      <a href="#training">Training</a>
-      <a href="#membership">Membership</a>
-    </nav>
-    <a class="btn btn-red btn-sm" href="#join">Join early</a>
+<header class="hd">
+  <a class="logo" href="#top" aria-label="X2 GYM"><img src="assets/img/x2-logo.webp" alt="X2 GYM" width="480" height="233"></a>
+  <nav class="nav" id="nav" aria-label="Main"><a href="#nile" data-en="The Nile">النيل</a><a href="#recovery" data-en="Features">المميزات</a><a href="#find" data-en="Location">المكان</a><a href="#app" data-en="App">التطبيق</a></nav>
+  <div class="hd-end">
+    <button class="lang" type="button" id="lang" aria-label="Switch language">EN</button>
+    <a class="btn btn-red btn-sm" href="#join" data-en="Join early">سجّل بدري</a>
+    <button class="burger" type="button" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /> </svg> </button>
   </div>
 </header>
-
-<div class="menu" id="menu" aria-hidden="true">
-  <nav class="menu-nav" aria-label="Menu">
-    <a href="#floors"><span>Floors</span></a>
-    <a href="#visit"><span>Find us</span></a>
-    <a href="#app"><span>App</span></a>
-    <a href="#training"><span>Training</span></a>
-    <a href="#membership"><span>Membership</span></a>
-  </nav>
-  <i class="rline" aria-hidden="true"></i>
-  <p class="ar" lang="ar" dir="rtl">كورنيش النيل · بني سويف</p>
-</div>
-
-<main>
-  <!-- 1 · the name, nothing else -->
-  <section class="hero" id="top" aria-label="X2 GYM">
-    <div class="hero-in">
-    <h1 class="lockup">
-      <img class="lk-mark" src="assets/img/x2-mark.webp" srcset="assets/img/x2-mark-520.webp 520w, assets/img/x2-mark.webp 1017w" sizes="(max-width: 700px) 78vw, 620px" alt="X2" width="1017" height="499" fetchpriority="high">
-      <span class="lk-gym">GYM</span>
-      <span class="lk-tag"><i aria-hidden="true"></i><b>Stronger everyday</b><i aria-hidden="true"></i></span>
-    </h1>
-    <i class="hero-floor" aria-hidden="true"></i>
-    <span class="cue" aria-hidden="true"><i></i></span>
+<main id="top">
+<section class="hero">
+  <div class="hero-txt">
+    <p class="chip in"><i></i><span data-en="Opening soon · Beni Suef Corniche">الافتتاح قريباً · كورنيش بني سويف</span></p>
+    <h1><span class="ln"><span data-en="Train">تمرينك</span></span><span class="ln"><span data-en="on the <em>Nile.</em>">على <em>النيل.</em></span></span></h1>
+    <p class="sub in" data-en="Weights, sauna, spa, and a view you can't miss.">حديد، ساونا، سبا، وفيو ما يتفوّتش.</p>
+    <div class="btns in">
+      <a class="btn btn-red" href="#join" data-en="Save your spot">احجز مكانك</a>
+      <a class="btn btn-line" href="https://wa.me/201558340004?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20X2%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg> <span data-en="WhatsApp">واتساب</span></a>
     </div>
-  </section>
+  </div>
+  <div class="hero-media">
+    <div class="slides"><figure class="slide on"><img src="assets/img/l-reception-s.webp" srcset="assets/img/l-reception-s.webp 720w, assets/img/l-reception.webp 1376w" sizes="(max-width:900px) 100vw, 58vw" alt="الريسبشن المطل على النيل"></figure><figure class="slide"><img src="assets/img/l-jacuzzi-s.webp" srcset="assets/img/l-jacuzzi-s.webp 720w, assets/img/l-jacuzzi.webp 1376w" sizes="(max-width:900px) 100vw, 58vw" alt="الجاكوزي بإطلالة على النيل" loading="lazy"></figure><figure class="slide"><img src="assets/img/l-men-s.webp" srcset="assets/img/l-men-s.webp 720w, assets/img/l-men.webp 1376w" sizes="(max-width:900px) 100vw, 58vw" alt="صالة الحديد" loading="lazy"></figure></div>
+    <div class="dots"><button type="button" class="on" aria-label="صورة 1"><i></i></button><button type="button" class="" aria-label="صورة 2"><i></i></button><button type="button" class="" aria-label="صورة 3"><i></i></button></div>
+    <div class="badge"><img src="assets/img/x2-logo.webp" alt="" width="480" height="233"></div>
+  </div>
+</section>
 
-  <!-- 2 · two floors: come together, each to your own floor -->
-  <section class="duo" id="floors" aria-label="Two floors">
-    <div class="duo-pin">
-      <header class="duo-hd">
-        <p class="eyebrow">Two floors</p>
-        <h2 class="h-lg">Come together.<br>Train apart.</h2>
-        <p class="ar" lang="ar" dir="rtl">تعالى إنت ومراتك أو خطيبتك، وكل واحد يطلع على دوره.</p>
-      </header>
-      <div class="bld" role="img" aria-label="The X2 building on the Corniche: the bank at street level, the ladies floor above it, the men's floor on top">
-        <div class="lvl lvl-m">
-          <img src="assets/img/men-720.webp?v=2" alt="" width="720" height="579" loading="lazy">
-          <div class="lvl-cap"><b>Men</b><span>Upper floor</span><span class="ar" lang="ar" dir="rtl">دور الرجالة</span></div>
-          <i class="lvl-line" aria-hidden="true"></i>
-        </div>
-        <div class="lvl lvl-f">
-          <img src="assets/img/ladies-720.webp?v=2" alt="" width="720" height="305" loading="lazy">
-          <div class="lvl-cap"><b>Ladies</b><span>Private floor</span><span class="ar" lang="ar" dir="rtl">دور السيدات</span></div>
-          <i class="lvl-line" aria-hidden="true"></i>
-        </div>
-        <div class="lvl lvl-b">
-          <div class="lvl-cap"><span>Abu Dhabi Islamic Bank</span><span class="ar" lang="ar" dir="rtl">بنك أبوظبي الإسلامي</span></div>
-        </div>
-        <i class="bld-core" aria-hidden="true"></i>
-        <i class="bld-street" aria-hidden="true"></i>
-        <span class="bld-road" aria-hidden="true">Nile Corniche</span>
-        <span class="dot dot-him" aria-hidden="true"><i></i><em>Him</em></span>
-        <span class="dot dot-her" aria-hidden="true"><i></i><em>Her</em></span>
-      </div>
+<div class="ticker" aria-hidden="true"><div class="tk"><span data-en="Right on the Nile">على النيل مباشرة</span><i>✦</i><span data-en="Sauna">ساونا</span><i>✦</i><span data-en="Jacuzzi">جاكوزي</span><i>✦</i><span data-en="Spa">سبا</span><i>✦</i><span data-en="Ice bath">حمام تلج</span><i>✦</i><span data-en="Smart lockers">لوكر ذكي</span><i>✦</i><span data-en="Latest equipment">أحدث الأجهزة</span><i>✦</i><span data-en="Right on the Nile">على النيل مباشرة</span><i>✦</i><span data-en="Sauna">ساونا</span><i>✦</i><span data-en="Jacuzzi">جاكوزي</span><i>✦</i><span data-en="Spa">سبا</span><i>✦</i><span data-en="Ice bath">حمام تلج</span><i>✦</i><span data-en="Smart lockers">لوكر ذكي</span><i>✦</i><span data-en="Latest equipment">أحدث الأجهزة</span><i>✦</i><span data-en="Right on the Nile">على النيل مباشرة</span><i>✦</i><span data-en="Sauna">ساونا</span><i>✦</i><span data-en="Jacuzzi">جاكوزي</span><i>✦</i><span data-en="Spa">سبا</span><i>✦</i><span data-en="Ice bath">حمام تلج</span><i>✦</i><span data-en="Smart lockers">لوكر ذكي</span><i>✦</i><span data-en="Latest equipment">أحدث الأجهزة</span><i>✦</i><span data-en="Right on the Nile">على النيل مباشرة</span><i>✦</i><span data-en="Sauna">ساونا</span><i>✦</i><span data-en="Jacuzzi">جاكوزي</span><i>✦</i><span data-en="Spa">سبا</span><i>✦</i><span data-en="Ice bath">حمام تلج</span><i>✦</i><span data-en="Smart lockers">لوكر ذكي</span><i>✦</i><span data-en="Latest equipment">أحدث الأجهزة</span><i>✦</i></div></div>
+
+<section class="nile" id="nile">
+  <figure class="nile-ph"><img class="drift" src="assets/img/l-nile-s.webp" srcset="assets/img/l-nile-s.webp 720w, assets/img/l-nile.webp 1376w" sizes="100vw" alt="إطلالة النيل من صالة الكارديو" loading="lazy"></figure>
+  <div class="nile-card">
+    <p class="eyebrow" data-en="The headline feature">أهم ميزة</p>
+    <h2 data-en="Eyes on the Nile,<br>the whole session.">عينك على النيل<br>طول التمرين.</h2>
+    <svg class="wave" viewBox="0 0 240 24" preserveAspectRatio="none" aria-hidden="true"><path d="M-60 12q15-10 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0 30 0"/></svg>
+  </div>
+</section>
+
+<section class="floors sec">
+  <div class="sec-hd"><h2 data-en="Two floors. Your comfort first.">دورين. راحتك الأول.</h2><p data-en="Men and ladies at the same time, each on their own floor.">رجالة وسيدات في نفس الوقت، كل واحد في دوره.</p></div>
+  <div class="tower">
+    <article class="floor f2"><img src="assets/img/l-men-s.webp" srcset="assets/img/l-men-s.webp 720w, assets/img/l-men.webp 1376w" sizes="(max-width:800px) 100vw, 50vw" alt="دور الرجالة" loading="lazy"><div><small data-en="Second floor">الدور التاني</small><h3 data-en="Men">الرجالة</h3></div></article>
+    <article class="floor f1"><img src="assets/img/l-ladies-s.webp" srcset="assets/img/l-ladies-s.webp 720w, assets/img/l-ladies.webp 1376w" sizes="(max-width:800px) 100vw, 50vw" alt="دور السيدات" loading="lazy"><div><small data-en="First floor">الدور الأول</small><h3 data-en="Ladies">السيدات</h3></div></article>
+    <div class="recep"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z" /> <path d="M20 16a8 8 0 1 0-16 0" /> <path d="M12 4v4" /> <path d="M10 4h4" /> </svg> <span data-en="One reception, on the first floor">ريسبشن واحد في الدور الأول</span><span class="lift" aria-hidden="true"><i></i></span></div>
+  </div>
+</section>
+
+<section class="recovery sec" id="recovery">
+  <div class="sec-hd"><h2 data-en="Train hard.<br>Recover harder.">اتمرّن جامد.<br>وروّق أجمد.</h2></div>
+  <div class="show">
+    <div class="stage"><figure class="shot on fx-sauna" id="shot-0"><img src="assets/img/l-sauna-s.webp" srcset="assets/img/l-sauna-s.webp 720w, assets/img/l-sauna.webp 1376w" sizes="(max-width:900px) 100vw, 60vw" alt="ساونا" loading="lazy"><span class="fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></figure><figure class="shot fx-jacuzzi" id="shot-1"><img src="assets/img/l-jacuzzi-s.webp" srcset="assets/img/l-jacuzzi-s.webp 720w, assets/img/l-jacuzzi.webp 1376w" sizes="(max-width:900px) 100vw, 60vw" alt="جاكوزي وسبا" loading="lazy"><span class="fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></figure><figure class="shot fx-ice" id="shot-2"><img src="assets/img/l-ice-s.webp" srcset="assets/img/l-ice-s.webp 720w, assets/img/l-ice.webp 1376w" sizes="(max-width:900px) 100vw, 60vw" alt="حمام التلج" loading="lazy"><span class="fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></figure><figure class="shot fx-lockers" id="shot-3"><img src="assets/img/l-lockers-s.webp" srcset="assets/img/l-lockers-s.webp 720w, assets/img/l-lockers.webp 1376w" sizes="(max-width:900px) 100vw, 60vw" alt="لوكر ذكي ودُش" loading="lazy"><span class="fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></figure><figure class="shot fx-cardio" id="shot-4"><img src="assets/img/l-cardio-s.webp" srcset="assets/img/l-cardio-s.webp 720w, assets/img/l-cardio.webp 1376w" sizes="(max-width:900px) 100vw, 60vw" alt="أحدث الأجهزة" loading="lazy"><span class="fx" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></figure></div>
+    <div class="tabs" role="tablist"><button type="button" role="tab" aria-selected="true" aria-controls="shot-0" class="tab on"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 3q1 4 4 6.5t3 5.5a1 1 0 0 1-14 0 5 5 0 0 1 1-3 1 1 0 0 0 5 0c0-2-1.5-3-1.5-5q0-2 2.5-4" /> </svg> <span class="tx"><b data-en="Sauna">ساونا</b><small data-en="Heat that loosens you up after training.">حرارة تفك العضلات بعد التمرين.</small></span><i class="bar"></i></button><button type="button" role="tab" aria-selected="false" aria-controls="shot-1" class="tab"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2 12q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 19q2.5 2 5 0t5 0 5 0 5 0" /> <path d="M2 5q2.5 2 5 0t5 0 5 0 5 0" /> </svg> <span class="tx"><b data-en="Jacuzzi & Spa">جاكوزي وسبا</b><small data-en="Warm water, the Nile in front of you.">مية دافية، وقدامك النيل.</small></span><i class="bar"></i></button><button type="button" role="tab" aria-selected="false" aria-controls="shot-2" class="tab"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="m10 20-1.25-2.5L6 18" /> <path d="M10 4 8.75 6.5 6 6" /> <path d="m14 20 1.25-2.5L18 18" /> <path d="m14 4 1.25 2.5L18 6" /> <path d="m17 21-3-6h-4" /> <path d="m17 3-3 6 1.5 3" /> <path d="M2 12h6.5L10 9" /> <path d="m20 10-1.5 2 1.5 2" /> <path d="M22 12h-6.5L14 15" /> <path d="m4 10 1.5 2L4 14" /> <path d="m7 21 3-6-1.5-3" /> <path d="m7 3 3 6h4" /> </svg> <span class="tx"><b data-en="Ice Bath">حمام التلج</b><small data-en="Recovery the way athletes do it.">ريكفري زي المحترفين.</small></span><i class="bar"></i></button><button type="button" role="tab" aria-selected="false" aria-controls="shot-3" class="tab"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <circle cx="12" cy="16" r="1" /> <rect x="3" y="10" width="18" height="12" rx="2" /> <path d="M7 10V7a5 5 0 0 1 10 0v3" /> </svg> <span class="tx"><b data-en="Smart lockers & showers">لوكر ذكي ودُش</b><small data-en="Your things stay safe, you leave fresh.">حاجتك في أمان، وتخرج فريش.</small></span><i class="bar"></i></button><button type="button" role="tab" aria-selected="false" aria-controls="shot-4" class="tab"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M17.596 12.768a2 2 0 1 0 2.829-2.829l-1.768-1.767a2 2 0 0 0 2.828-2.829l-2.828-2.828a2 2 0 0 0-2.829 2.828l-1.767-1.768a2 2 0 1 0-2.829 2.829z" /> <path d="m2.5 21.5 1.4-1.4" /> <path d="m20.1 3.9 1.4-1.4" /> <path d="M5.343 21.485a2 2 0 1 0 2.829-2.828l1.767 1.768a2 2 0 1 0 2.829-2.829l-6.364-6.364a2 2 0 1 0-2.829 2.829l1.768 1.767a2 2 0 0 0-2.828 2.829z" /> <path d="m9.6 14.4 4.8-4.8" /> </svg> <span class="tx"><b data-en="Latest equipment">أحدث الأجهزة</b><small data-en="New generation strength and cardio.">حديد وكارديو من أحدث جيل.</small></span><i class="bar"></i></button></div>
+  </div>
+</section>
+
+<section class="find sec" id="find">
+  <div class="sec-hd"><h2 data-en="Impossible to miss.">مكاننا ما يتوهش.</h2><p data-en="Nile Corniche, above Abu Dhabi Islamic Bank, next to B.Laban and Lamera.">كورنيش النيل، فوق بنك أبوظبي الإسلامي، وجنب بلبن ولاميرا.</p></div>
+  <figure class="map">
+    <img src="assets/img/map.webp" alt="لقطة من خرائط جوجل لكورنيش النيل في بني سويف" width="1042" height="888" loading="lazy">
+    <span class="pin near lamera" style="--x:70.54%;--y:25.00%"><i></i><span class="tag"><b data-en="Lamera">لاميرا</b></span></span>
+    <span class="pin near laban" style="--x:61.52%;--y:33.67%"><i></i><span class="tag"><b data-en="B.Laban">فرع بلبن</b></span></span>
+    <span class="pin me" style="--x:45.49%;--y:48.65%"><i></i><span class="tag"><img src="assets/img/x2-logo.webp" alt="" width="480" height="233"><b data-en="X2 GYM">X2 GYM</b></span></span>
+  </figure>
+  <p class="map-credit">Map data ©2026 Google</p>
+  <div class="center"><a class="btn btn-red" href="https://www.google.com/maps/search/?api=1&amp;query=29.0656507%2C31.106672" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M10.03 15.76a3 3 0 0 0-1.8-1.8l-5.71-2.08a1 1 0 0 1 .1-1.8l17-7a1 1 0 0 1 1.3 1.3l-7 17a1 1 0 0 1-1.86-.04z" /> </svg> <span data-en="Get directions">الاتجاهات على الخريطة</span></a></div>
+</section>
+
+<section class="app sec" id="app">
+  <div class="app-txt">
+    <p class="eyebrow" data-en="The X2 app">تطبيق X2</p>
+    <h2 data-en="Your whole gym<br>in your pocket.">الجيم كله<br>في موبايلك.</h2>
+    <ul class="app-list"><li><button type="button" class="on"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <rect width="5" height="5" x="3" y="3" rx="1" /> <rect width="5" height="5" x="16" y="3" rx="1" /> <rect width="5" height="5" x="3" y="16" rx="1" /> <path d="M21 16h-3a2 2 0 0 0-2 2v3" /> <path d="M21 21v.01" /> <path d="M12 7v3a2 2 0 0 1-2 2H7" /> <path d="M3 12h.01" /> <path d="M12 3h.01" /> <path d="M12 16v.01" /> <path d="M16 12h1" /> <path d="M21 12v.01" /> <path d="M12 21v-1" /> </svg> <span data-en="Your QR pass">كارت دخولك QR</span></button></li><li><button type="button" class=""><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M8 2v3" /> <path d="M16 2v3" /> <rect x="3" y="3" width="18" height="18" rx="2" /> <path d="M3 9h18" /> <path d="M8 13h.01" /> <path d="M12 13h.01" /> <path d="M16 13h.01" /> <path d="M8 17h.01" /> <path d="M12 17h.01" /> <path d="M16 17h.01" /> </svg> <span data-en="Class timetable">جدول الكلاسات</span></button></li><li><button type="button" class=""><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M3 12a9 9 0 0 1 9-9 9.75 9.75 0 0 1 6.74 2.74L21 8" /> <path d="M21 3v5h-5" /> <path d="M21 12a9 9 0 0 1-9 9 9.75 9.75 0 0 1-6.74-2.74L3 16" /> <path d="M8 16H3v5" /> </svg> <span data-en="Renew or freeze">جدّد أو جمّد</span></button></li><li><button type="button" class=""><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M16 7h6v6" /> <path d="m22 7-8.5 8.5-5-5L2 17" /> </svg> <span data-en="Track progress">تابع تقدمك</span></button></li></ul>
+    <div class="get">
+      <a class="btn btn-ink" href="https://a7madshiref001-ctrl.github.io/x2-app/get.html"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M12 15V3" /> <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4" /> <path d="m7 10 5 5 5-5" /> </svg> <span data-en="Get the app">حمّل التطبيق</span></a>
+      <div class="qr"><svg viewBox="-2 -2 37 37" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0h7v1h-7zM10 0h3v1h-3zM16 0h2v1h-2zM19 0h1v1h-1zM22 0h2v1h-2zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM12 1h1v1h-1zM15 1h2v1h-2zM22 1h1v1h-1zM24 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM21 2h2v1h-2zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM15 3h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM13 4h4v1h-4zM18 4h4v1h-4zM23 4h2v1h-2zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h3v1h-3zM12 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h1v1h-1zM16 7h1v1h-1zM20 7h3v1h-3zM24 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM13 8h2v1h-2zM17 8h4v1h-4zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h5v1h-5zM3 9h2v1h-2zM7 9h2v1h-2zM11 9h1v1h-1zM13 9h2v1h-2zM16 9h4v1h-4zM21 9h1v1h-1zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM2 10h1v1h-1zM4 10h3v1h-3zM8 10h2v1h-2zM12 10h4v1h-4zM17 10h1v1h-1zM22 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM9 11h1v1h-1zM13 11h1v1h-1zM16 11h3v1h-3zM21 11h2v1h-2zM24 11h1v1h-1zM28 11h4v1h-4zM0 12h4v1h-4zM6 12h5v1h-5zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM22 12h1v1h-1zM28 12h2v1h-2zM31 12h1v1h-1zM2 13h3v1h-3zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h4v1h-4zM23 13h1v1h-1zM25 13h2v1h-2zM30 13h3v1h-3zM0 14h1v1h-1zM2 14h7v1h-7zM10 14h1v1h-1zM13 14h1v1h-1zM15 14h2v1h-2zM21 14h1v1h-1zM24 14h3v1h-3zM28 14h1v1h-1zM31 14h1v1h-1zM1 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM12 15h1v1h-1zM14 15h2v1h-2zM20 15h2v1h-2zM24 15h3v1h-3zM28 15h1v1h-1zM30 15h1v1h-1zM3 16h2v1h-2zM6 16h1v1h-1zM9 16h2v1h-2zM12 16h2v1h-2zM15 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM24 16h2v1h-2zM27 16h2v1h-2zM32 16h1v1h-1zM0 17h1v1h-1zM2 17h4v1h-4zM8 17h2v1h-2zM11 17h3v1h-3zM18 17h2v1h-2zM21 17h1v1h-1zM23 17h1v1h-1zM26 17h2v1h-2zM29 17h4v1h-4zM1 18h6v1h-6zM9 18h4v1h-4zM15 18h1v1h-1zM18 18h1v1h-1zM21 18h2v1h-2zM27 18h2v1h-2zM30 18h2v1h-2zM2 19h3v1h-3zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h3v1h-3zM19 19h4v1h-4zM26 19h5v1h-5zM0 20h2v1h-2zM4 20h3v1h-3zM9 20h2v1h-2zM13 20h2v1h-2zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h2v1h-2zM27 20h3v1h-3zM32 20h1v1h-1zM0 21h1v1h-1zM2 21h3v1h-3zM7 21h3v1h-3zM11 21h3v1h-3zM15 21h2v1h-2zM19 21h2v1h-2zM22 21h2v1h-2zM26 21h2v1h-2zM29 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM3 22h2v1h-2zM6 22h2v1h-2zM10 22h2v1h-2zM17 22h2v1h-2zM21 22h1v1h-1zM28 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM2 23h2v1h-2zM5 23h1v1h-1zM8 23h2v1h-2zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM21 23h2v1h-2zM24 23h2v1h-2zM28 23h4v1h-4zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h2v1h-2zM11 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM31 24h1v1h-1zM8 25h1v1h-1zM10 25h3v1h-3zM16 25h2v1h-2zM19 25h4v1h-4zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM9 26h1v1h-1zM12 26h1v1h-1zM14 26h2v1h-2zM17 26h1v1h-1zM20 26h5v1h-5zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM17 27h2v1h-2zM20 27h2v1h-2zM23 27h2v1h-2zM28 27h3v1h-3zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM11 28h2v1h-2zM14 28h3v1h-3zM24 28h6v1h-6zM31 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h2v1h-2zM11 29h2v1h-2zM14 29h2v1h-2zM18 29h4v1h-4zM23 29h1v1h-1zM28 29h1v1h-1zM31 29h2v1h-2zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h4v1h-4zM15 30h2v1h-2zM23 30h5v1h-5zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h2v1h-2zM15 31h1v1h-1zM18 31h4v1h-4zM25 31h2v1h-2zM28 31h3v1h-3zM0 32h7v1h-7zM8 32h2v1h-2zM14 32h4v1h-4zM19 32h1v1h-1zM22 32h4v1h-4zM27 32h1v1h-1zM31 32h1v1h-1z"/></svg><small data-en="Scan to install">امسح بالكاميرا</small></div>
     </div>
-  </section>
+  </div>
+  <div class="phones"><div class="phone"><img class="scr on" src="assets/img/app2-home.webp" alt="كارت دخولك QR" width="600" height="1298" loading="lazy"><img class="scr" src="assets/img/app2-classes.webp" alt="جدول الكلاسات" width="600" height="1298" loading="lazy"><img class="scr" src="assets/img/app2-me.webp" alt="جدّد أو جمّد" width="600" height="1298" loading="lazy"><img class="scr" src="assets/img/app2-progress.webp" alt="تابع تقدمك" width="600" height="1298" loading="lazy"></div></div>
+</section>
 
-  <!-- 3 · where: on the Corniche, right above the bank -->
-  <section class="sec where" id="visit">
-    <header class="sec-hd">
-      <p class="eyebrow" data-rv>Find us</p>
-      <h2 class="h-lg" data-split>Right above ADIB.</h2>
-      <i class="rline" data-line aria-hidden="true"></i>
-      <p class="ar" lang="ar" dir="rtl" data-rv>كورنيش النيل، فوق بنك أبوظبي الإسلامي،<br>على نفس صف بلبن.</p>
-    </header>
-    <figure class="map" role="img" aria-label="Map: X2 GYM on the Nile Corniche in Beni Suef, above Abu Dhabi Islamic Bank, a few steps from B.Laban">
-      <svg viewBox="0 0 600 600" aria-hidden="true">
-        <defs>
-          <linearGradient id="nileG" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d141b"/><stop offset="1" stop-color="#070a0d"/></linearGradient>
-        </defs>
-        <g class="m-nile">
-          <path d="M-21 604 L667 122 L760 760 L-120 760 Z" fill="url(#nileG)"/>
-          <path class="m-wave" d="M60 640 L700 192 M120 690 L720 270 M200 720 L740 356 M300 740 L760 450" />
-          <path class="m-bank" d="M-21 604 L667 122"/>
-        </g>
-        <g class="m-streets">
-          <path d="M53 503 L-96 290 M159 429 L10 216 M266 354 L117 141 M372 280 L223 67 M479 205 L330 -8 M585 131 L436 -82"/>
-        </g>
-        <g class="m-road">
-          <path class="m-road-fill" d="M-44 571 L644 89"/>
-          <path class="m-edge" d="M-49 564 L639 82"/>
-          <path class="m-edge" d="M-39 578 L649 96"/>
-        </g>
-        <g class="m-walk">
-          <circle cx="296" cy="302" r="3"/><circle cx="310" cy="292" r="3"/><circle cx="324" cy="282" r="3"/><circle cx="338" cy="272" r="3"/>
-        </g>
-      </svg>
-      <span class="m-lbl m-nile-t" aria-hidden="true">Nile<span class="ar" lang="ar">النيل</span></span>
-      <span class="m-lbl m-road-t" aria-hidden="true"><span class="ar" lang="ar">كورنيش النيل</span>Nile Corniche</span>
-      <span class="m-pt m-bl" aria-hidden="true"><i></i><span><b>B.Laban</b><span class="ar" lang="ar">بلبن</span></span></span>
-      <span class="m-pin" aria-hidden="true"><i class="m-ring"></i><i class="m-head"></i></span>
-      <span class="m-card" aria-hidden="true"><img src="assets/img/x2-mark-160.webp" alt="" width="160" height="79"><span>Above ADIB</span><span class="ar" lang="ar">فوق بنك أبوظبي الإسلامي</span></span>
-    </figure>
-    <dl class="facts">
-      <div data-rv><dt>Where</dt><dd>Nile Corniche, Beni Suef<span class="ar" lang="ar" dir="rtl">كورنيش النيل، فوق بنك أبوظبي الإسلامي</span></dd></div>
-      <div data-rv><dt>When</dt><dd>Opening soon<span class="sub">Hours announced at opening</span></dd></div>
-      <div data-rv><dt>Talk</dt><dd><a class="ul" href="https://www.facebook.com/x2gym.benisuef" target="_blank" rel="noopener">Facebook</a><span class="sub">x2gym.benisuef</span></dd></div>
-    </dl>
-    <div class="center btns" data-rv>
-      <a class="btn btn-red" href="#" target="_blank" rel="noopener" data-map hidden>Directions<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-      <a class="btn btn-line" href="https://m.me/x2gym.benisuef" target="_blank" rel="noopener">Message us<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </section>
-
-  <!-- 4 · the app in four steps -->
-  <section class="sec app" id="app">
-    <header class="sec-hd">
-      <p class="eyebrow" data-rv>The X2 app</p>
-      <h2 class="h-lg" data-split>Your gym.<br>In your pocket.</h2>
-      <i class="rline" data-line aria-hidden="true"></i>
-      <p class="ar" lang="ar" dir="rtl" data-rv>كل حاجة في الجيم من موبايلك، في 4 خطوات.</p>
-    </header>
-    <div class="steps">
-      <div class="steps-in">
-        <figure class="phone" aria-label="Screens from the X2 member app">
-          <div class="screen">
-            <div class="scr on"><img src="assets/img/app2-home.webp" alt="Member card with the QR code" width="600" height="1298"><i class="scan" aria-hidden="true"></i></div>
-            <div class="scr"><img src="assets/img/app2-classes.webp?v=2" alt="Class timetable" width="600" height="1298" loading="lazy"><i class="hl" style="--x:4.6%;--y:16.2%;--w:90.8%;--h:8.6%" aria-hidden="true"></i></div>
-            <div class="scr"><img src="assets/img/app2-me.webp" alt="Account with the plan and Renew" width="600" height="1298" loading="lazy"><i class="hl" style="--x:4.6%;--y:48%;--w:90.8%;--h:7.2%" aria-hidden="true"></i></div>
-            <div class="scr"><img src="assets/img/app2-progress.webp" alt="Progress: visits, weight and body check" width="600" height="1298" loading="lazy"><i class="hl" style="--x:4.6%;--y:52%;--w:90.8%;--h:24%" aria-hidden="true"></i></div>
-          </div>
-        </figure>
-        <div class="step-bar" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
-        <ol class="step-list">
-          <li class="step on"><button type="button"><span class="step-n">01</span><b>Your QR is your key.</b><span class="ar" lang="ar" dir="rtl">افتح التطبيق، ورّي الكود للبوابة، وادخل.</span></button></li>
-          <li class="step"><button type="button"><span class="step-n">02</span><b>See the classes.</b><span class="ar" lang="ar" dir="rtl">جدول الكلاسات على موبايلك، وتعالى في الميعاد من غير حجز.</span></button></li>
-          <li class="step"><button type="button"><span class="step-n">03</span><b>Renew or freeze.</b><span class="ar" lang="ar" dir="rtl">جدّد أو جمّد اشتراكك من غير طابور.</span></button></li>
-          <li class="step"><button type="button"><span class="step-n">04</span><b>See your progress.</b><span class="ar" lang="ar" dir="rtl">تمرينك ووزنك قدامك أول بأول.</span></button></li>
-        </ol>
-      </div>
-    </div>
-    <div class="getapp" data-rv>
-      <a class="get-btn" href="https://a7madshiref001-ctrl.github.io/x2-app/get.html">
-        <img src="assets/img/app-icon-144.webp" alt="" width="144" height="144">
-        <span><small>iPhone · Android</small>Get the app</span>
-        <svg class="get-arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h13M13 6l6 6-6 6"/></svg>
-      </a>
-      <div class="get-qr">
-        <svg viewBox="-2 -2 37 37" shape-rendering="crispEdges" aria-hidden="true"><path d="M0 0h7v1h-7zM10 0h3v1h-3zM16 0h2v1h-2zM19 0h1v1h-1zM22 0h2v1h-2zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM9 1h1v1h-1zM12 1h1v1h-1zM15 1h2v1h-2zM22 1h1v1h-1zM24 1h1v1h-1zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM14 2h1v1h-1zM16 2h1v1h-1zM18 2h1v1h-1zM21 2h2v1h-2zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM8 3h3v1h-3zM15 3h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM24 3h1v1h-1zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM8 4h1v1h-1zM11 4h1v1h-1zM13 4h4v1h-4zM18 4h4v1h-4zM23 4h2v1h-2zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM8 5h3v1h-3zM12 5h1v1h-1zM18 5h1v1h-1zM20 5h1v1h-1zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM8 7h2v1h-2zM11 7h2v1h-2zM14 7h1v1h-1zM16 7h1v1h-1zM20 7h3v1h-3zM24 7h1v1h-1zM0 8h1v1h-1zM2 8h5v1h-5zM9 8h1v1h-1zM13 8h2v1h-2zM17 8h4v1h-4zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h5v1h-5zM3 9h2v1h-2zM7 9h2v1h-2zM11 9h1v1h-1zM13 9h2v1h-2zM16 9h4v1h-4zM21 9h1v1h-1zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM2 10h1v1h-1zM4 10h3v1h-3zM8 10h2v1h-2zM12 10h4v1h-4zM17 10h1v1h-1zM22 10h1v1h-1zM26 10h1v1h-1zM28 10h1v1h-1zM30 10h2v1h-2zM0 11h2v1h-2zM3 11h1v1h-1zM9 11h1v1h-1zM13 11h1v1h-1zM16 11h3v1h-3zM21 11h2v1h-2zM24 11h1v1h-1zM28 11h4v1h-4zM0 12h4v1h-4zM6 12h5v1h-5zM12 12h1v1h-1zM14 12h1v1h-1zM16 12h1v1h-1zM22 12h1v1h-1zM28 12h2v1h-2zM31 12h1v1h-1zM2 13h3v1h-3zM7 13h1v1h-1zM9 13h1v1h-1zM11 13h1v1h-1zM13 13h1v1h-1zM15 13h1v1h-1zM17 13h4v1h-4zM23 13h1v1h-1zM25 13h2v1h-2zM30 13h3v1h-3zM0 14h1v1h-1zM2 14h7v1h-7zM10 14h1v1h-1zM13 14h1v1h-1zM15 14h2v1h-2zM21 14h1v1h-1zM24 14h3v1h-3zM28 14h1v1h-1zM31 14h1v1h-1zM1 15h1v1h-1zM5 15h1v1h-1zM8 15h1v1h-1zM12 15h1v1h-1zM14 15h2v1h-2zM20 15h2v1h-2zM24 15h3v1h-3zM28 15h1v1h-1zM30 15h1v1h-1zM3 16h2v1h-2zM6 16h1v1h-1zM9 16h2v1h-2zM12 16h2v1h-2zM15 16h1v1h-1zM17 16h1v1h-1zM20 16h1v1h-1zM22 16h1v1h-1zM24 16h2v1h-2zM27 16h2v1h-2zM32 16h1v1h-1zM0 17h1v1h-1zM2 17h4v1h-4zM8 17h2v1h-2zM11 17h3v1h-3zM18 17h2v1h-2zM21 17h1v1h-1zM23 17h1v1h-1zM26 17h2v1h-2zM29 17h4v1h-4zM1 18h6v1h-6zM9 18h4v1h-4zM15 18h1v1h-1zM18 18h1v1h-1zM21 18h2v1h-2zM27 18h2v1h-2zM30 18h2v1h-2zM2 19h3v1h-3zM7 19h1v1h-1zM9 19h1v1h-1zM11 19h1v1h-1zM14 19h3v1h-3zM19 19h4v1h-4zM26 19h5v1h-5zM0 20h2v1h-2zM4 20h3v1h-3zM9 20h2v1h-2zM13 20h2v1h-2zM18 20h1v1h-1zM20 20h1v1h-1zM22 20h2v1h-2zM27 20h3v1h-3zM32 20h1v1h-1zM0 21h1v1h-1zM2 21h3v1h-3zM7 21h3v1h-3zM11 21h3v1h-3zM15 21h2v1h-2zM19 21h2v1h-2zM22 21h2v1h-2zM26 21h2v1h-2zM29 21h1v1h-1zM32 21h1v1h-1zM0 22h1v1h-1zM3 22h2v1h-2zM6 22h2v1h-2zM10 22h2v1h-2zM17 22h2v1h-2zM21 22h1v1h-1zM28 22h1v1h-1zM31 22h1v1h-1zM0 23h1v1h-1zM2 23h2v1h-2zM5 23h1v1h-1zM8 23h2v1h-2zM12 23h1v1h-1zM14 23h1v1h-1zM16 23h1v1h-1zM21 23h2v1h-2zM24 23h2v1h-2zM28 23h4v1h-4zM0 24h1v1h-1zM2 24h3v1h-3zM6 24h1v1h-1zM8 24h2v1h-2zM11 24h1v1h-1zM14 24h1v1h-1zM17 24h1v1h-1zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM31 24h1v1h-1zM8 25h1v1h-1zM10 25h3v1h-3zM16 25h2v1h-2zM19 25h4v1h-4zM24 25h1v1h-1zM28 25h1v1h-1zM30 25h1v1h-1zM32 25h1v1h-1zM0 26h7v1h-7zM9 26h1v1h-1zM12 26h1v1h-1zM14 26h2v1h-2zM17 26h1v1h-1zM20 26h5v1h-5zM26 26h1v1h-1zM28 26h1v1h-1zM30 26h2v1h-2zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM10 27h1v1h-1zM12 27h1v1h-1zM14 27h1v1h-1zM17 27h2v1h-2zM20 27h2v1h-2zM23 27h2v1h-2zM28 27h3v1h-3zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM8 28h2v1h-2zM11 28h2v1h-2zM14 28h3v1h-3zM24 28h6v1h-6zM31 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h2v1h-2zM11 29h2v1h-2zM14 29h2v1h-2zM18 29h4v1h-4zM23 29h1v1h-1zM28 29h1v1h-1zM31 29h2v1h-2zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h4v1h-4zM15 30h2v1h-2zM23 30h5v1h-5zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM10 31h2v1h-2zM15 31h1v1h-1zM18 31h4v1h-4zM25 31h2v1h-2zM28 31h3v1h-3zM0 32h7v1h-7zM8 32h2v1h-2zM14 32h4v1h-4zM19 32h1v1h-1zM22 32h4v1h-4zM27 32h1v1h-1zM31 32h1v1h-1z"/></svg>
-        <p><b>Scan to install</b><span class="ar" lang="ar" dir="rtl">امسح الكود بكاميرا موبايلك</span></p>
-      </div>
-      <p class="ar get-note" lang="ar" dir="rtl">مجاني للأعضاء، على الآيفون والأندرويد.</p>
-    </div>
-  </section>
-
-  <!-- 5 · training -->
-  <section class="sec training" id="training">
-    <header class="sec-hd">
-      <p class="eyebrow" data-rv>Training</p>
-      <h2 class="h-lg" data-split>Train. Progress. Repeat.</h2>
-      <i class="rline" data-line aria-hidden="true"></i>
-      <p class="ar" lang="ar" dir="rtl" data-rv>حديد ولياقة وكلاسات وتدريب خاص</p>
-    </header>
-    <div class="cards">
-      <article class="card" data-rv>
-        <figure class="ph" data-img><img src="assets/img/strength-480.webp" srcset="assets/img/strength-480.webp 480w, assets/img/strength.webp 895w" sizes="(max-width: 860px) 46vw, 22vw" alt="Chalked hands gripping a barbell" width="480" height="601" loading="lazy"></figure>
-        <h3>Strength</h3>
-        <p class="small">Barbells, racks, platforms.</p>
-      </article>
-      <article class="card" data-rv>
-        <figure class="ph" data-img><img src="assets/img/conditioning-480.webp" srcset="assets/img/conditioning-480.webp 480w, assets/img/conditioning.webp 895w" sizes="(max-width: 860px) 46vw, 22vw" alt="A sled push on the turf" width="480" height="601" loading="lazy"></figure>
-        <h3>Conditioning</h3>
-        <p class="small">Sleds, turf, engines.</p>
-      </article>
-      <article class="card" data-rv>
-        <figure class="ph" data-img><img src="assets/img/classes-480.webp" srcset="assets/img/classes-480.webp 480w, assets/img/classes.webp 895w" sizes="(max-width: 860px) 46vw, 22vw" alt="The group studio set up before a class" width="480" height="601" loading="lazy"></figure>
-        <h3>Classes</h3>
-        <p class="small">Coached group sessions.</p>
-      </article>
-      <article class="card" data-rv>
-        <figure class="ph" data-img><img src="assets/img/coach-480.webp" srcset="assets/img/coach-480.webp 480w, assets/img/coach.webp 895w" sizes="(max-width: 860px) 46vw, 22vw" alt="A coach spotting a bench press" width="480" height="601" loading="lazy"></figure>
-        <h3>Personal Training</h3>
-        <p class="small">One coach. Your plan.</p>
-      </article>
-    </div>
-  </section>
-
-  <!-- 6 · membership -->
-  <section class="sec plans" id="membership">
-    <header class="sec-hd">
-      <p class="eyebrow" data-rv>Membership</p>
-      <h2 class="h-lg" data-split>Prices at opening.</h2>
-      <i class="rline" data-line aria-hidden="true"></i>
-      <p class="lead" data-rv>Register now and hear them first.</p>
-      <p class="ar" lang="ar" dir="rtl" data-rv>سجّل رقمك وهتعرف الأسعار قبل أي حد</p>
-    </header>
-    <ol class="plan-list">
-      <li class="plan" data-rv><span class="plan-i">01</span><span class="plan-n">Monthly</span><span class="plan-p">At opening</span></li>
-      <li class="plan" data-rv><span class="plan-i">02</span><span class="plan-n">3 Months</span><span class="plan-p">At opening</span></li>
-      <li class="plan" data-rv><span class="plan-i">03</span><span class="plan-n">12 Sessions</span><span class="plan-p">At opening</span></li>
-      <li class="plan" data-rv><span class="plan-i">04</span><span class="plan-n">Personal Training</span><span class="plan-p">At opening</span></li>
-    </ol>
-    <div class="center" data-rv><a class="btn btn-red" href="#join">Get early access<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a></div>
-  </section>
-
-  <!-- 7 · early access -->
-  <section class="join" id="join">
-    <figure class="join-bg" aria-hidden="true"><img src="assets/img/detail.webp" srcset="assets/img/detail-720.webp 720w, assets/img/detail.webp 1493w" sizes="100vw" alt="" width="1493" height="640" loading="lazy" data-par></figure>
-    <div class="join-in">
-      <header class="sec-hd">
-        <p class="eyebrow" data-rv>Push your limits</p>
-        <h2 class="h-lg" data-split>Be first in.</h2>
-        <i class="rline" data-line aria-hidden="true"></i>
-        <p class="lead" data-rv>Leave your number. We call you before the doors open.</p>
-        <p class="ar" lang="ar" dir="rtl" data-rv>سيب رقمك وهنكلمك قبل الافتتاح</p>
-      </header>
-      <form class="join-form" id="joinForm" novalidate data-rv>
-        <label class="fld"><span>Name</span><input name="name" type="text" autocomplete="name" required maxlength="60"></label>
-        <label class="fld"><span>Phone</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required maxlength="16" placeholder="01x xxxx xxxx"></label>
-        <fieldset class="seg">
-          <legend>Floor</legend>
-          <label><input type="radio" name="floor" value="Men" checked><span>Men</span></label>
-          <label><input type="radio" name="floor" value="Ladies"><span>Ladies</span></label>
-        </fieldset>
-        <button class="btn btn-red btn-block" type="submit">Get early access<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></button>
-        <p class="form-note" aria-live="polite"></p>
-      </form>
-    </div>
-  </section>
-
+<section class="join sec" id="join">
+  <div class="join-txt"><h2 data-en="Be one of<br>the first.">كن من<br>الأوائل.</h2><p data-en="Leave your number. We'll call you before we open.">سيب رقمك، وهنكلمك قبل الافتتاح.</p>
+    <a class="tel" href="https://wa.me/201558340004?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20X2%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD" target="_blank" rel="noopener"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg> <span dir="ltr">0155 834 0004</span></a></div>
+  <form class="form" id="form" novalidate>
+    <label><span data-en="Name">الاسم</span><input name="name" autocomplete="name" maxlength="60" required></label>
+    <label><span data-en="Mobile">الموبايل</span><input name="phone" type="tel" dir="ltr" autocomplete="tel" maxlength="16" placeholder="01x xxxx xxxx" required></label>
+    <fieldset><legend data-en="Floor">الدور</legend><label><input type="radio" name="floor" value="Men" checked><span data-en="Men">رجالة</span></label><label><input type="radio" name="floor" value="Ladies"><span data-en="Ladies">سيدات</span></label></fieldset>
+    <button class="btn btn-red" type="submit" data-en="Sign me up">سجّلني</button>
+    <p class="note" aria-live="polite"></p>
+  </form>
+</section>
 </main>
-
 <footer class="ft">
-  <i class="hero-floor ft-line" aria-hidden="true"></i>
-  <div class="ft-lockup">
-    <img src="assets/img/x2-mark-520.webp" alt="X2 GYM" width="520" height="255" loading="lazy">
-    <span class="lk-gym">GYM</span>
-    <span class="lk-tag"><i aria-hidden="true"></i><b>Stronger everyday</b><i aria-hidden="true"></i></span>
-  </div>
-  <nav class="ft-nav" aria-label="Footer">
-    <a href="#floors">Floors</a><a href="#visit">Find us</a><a href="#app">App</a><a href="#training">Training</a><a href="#membership">Membership</a>
-    <a href="https://www.facebook.com/x2gym.benisuef" target="_blank" rel="noopener">Facebook</a>
-  </nav>
-  <div class="ft-bot">
-    <span>© <span data-year>2026</span> X2 GYM · Beni Suef</span>
-    <a href="https://a7madshiref001-ctrl.github.io/athr/" target="_blank" rel="noopener">Built by ATHR</a>
-  </div>
+  <img src="assets/img/x2-logo.webp" alt="X2 GYM" width="480" height="233" loading="lazy">
+  <p class="slogan" dir="ltr">Stronger everyday</p>
+  <div class="ft-links"><a href="https://www.facebook.com/x2gym.benisuef" target="_blank" rel="noopener">Facebook</a><a href="https://wa.me/201558340004?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20X2%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD" target="_blank" rel="noopener">WhatsApp</a></div>
+  <p class="fine" data-en="The venue images are illustrative and will be replaced with real photos.">صور المكان في الموقع تصورية، وهتتبدل بصور حقيقية.</p>
+  <p class="fine">© 2026 X2 GYM · <a href="https://a7madshiref001-ctrl.github.io/athr/" target="_blank" rel="noopener">Built by ATHR</a></p>
 </footer>
-
-<a class="dock btn btn-red" href="#join" aria-hidden="true" tabindex="-1">Get early access<svg class="arr" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6"/></svg></a>
-
+<a class="fab" href="https://wa.me/201558340004?text=%D8%A3%D9%87%D9%84%D8%A7%D9%8B%20X2%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B9%D8%B1%D9%81%20%D9%85%D9%8A%D8%B9%D8%A7%D8%AF%20%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%AA%D8%A7%D8%AD" target="_blank" rel="noopener" aria-label="WhatsApp"><svg class="ic" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" > <path d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092 10 10 0 1 0-4.777-4.719" /> </svg> </a>
 <script src="assets/vendor/gsap.min.js" defer></script>
-<script src="assets/vendor/ScrollTrigger.min.js" defer></script>
-<script src="assets/vendor/SplitText.min.js" defer></script>
-<script src="assets/vendor/lenis.min.js" defer></script>
-<script src="assets/site.js?v=8" defer></script>
+<script src="assets/site.js?v=11" defer></script>
 </body>
 </html>
